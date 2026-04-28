@@ -126,8 +126,8 @@ credits: {
   poem: "ruchika bhuyan",
   humanMusic: "eric jiang",
   aiMusic: "gemini",
-  humanArt: "aarav kumar & ananya mukerji",
-  aiArt: "chatgpt 4o & gemini"
+  humanArt: "aarav kumar | ananya mukerji",
+  aiArt: "chatgpt 4o | gemini"
 }
     },
     {
@@ -178,8 +178,8 @@ credits: {
   poem: "ruchika bhuyan",
   humanMusic: "lyons wang",
   aiMusic: "gemini",
-  humanArt: "aarav kumar",
-  aiArt: "chatgpt 4o, anthropic, & gemini"
+  humanArt: "aarav kumar | naisha didwania",
+  aiArt: "chatgpt 4o | anthropic | gemini"
 }
     },
     {
@@ -244,8 +244,8 @@ credits: {
   poem: "ruchika bhuyan",
   humanMusic: "mahi agarwal",
   aiMusic: "suno ai",
-  humanArt: "aarav kumar",
-  aiArt: "chatgpt 4o, anthropic, & gemini"
+  humanArt: "aarav kumar | naisha didwania",
+  aiArt: "chatgpt 4o | anthropic | & gemini"
 }
     },
     {
@@ -298,8 +298,8 @@ credits: {
   poem: "ruchika bhuyan",
   humanMusic: "mahi agarwal",
   aiMusic: "gemini",
-  humanArt: "aarav kumar",
-  aiArt: "chatgpt 4o, anthropic, & gemini"
+  humanArt: "aarav kumar | naisha didwania",
+  aiArt: "chatgpt 4o | anthropic | gemini"
 }
     },
   ];
