@@ -1,7 +1,7 @@
-import type { NextConfig } from "next";
-
-const nextConfig: NextConfig = {
-  /* config options here */
+const nextConfig = {
+  output: "export",
+  basePath: "/TO-HAVE-A-HEART",
+  assetPrefix: "/TO-HAVE-A-HEART/",
 };
 
 export default nextConfig;
